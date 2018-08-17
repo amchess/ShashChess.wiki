@@ -1,0 +1,108 @@
+# Test an engine against another
+The best way is by a match based on a number of starting positions.
+These positions must be carefully chosen and, for that, we have to have the goal
+to test the two engines on the highest number of different strategic situations.
+Because the positions are from opening phase, we considered the following center type's configurations well known in chess literature:
+
+1. Closed
+
+Example 
+
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Closed.png|alt=closed]]
+
+2. Open
+
+Example
+
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Open.png|alt=open]]
+
+3. Mobile
+
+Example
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Mobile.png|alt=mobile]]
+
+4. Static
+
+Example
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Static.png|alt=static]]
+
+5. Hanging pawns
+
+Example
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Hanging.png|alt=hanging]]
+
+6. Small
+
+Example
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Small.png|alt=small]]
+
+7. Classical
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Classical.png|alt=classical]]
+
+Example
+
+8. Isolated pawn
+
+Example
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Isolated.png|alt=isolated]]
+
+9. Saw Tooth
+
+Example
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Sawtooth.png|alt=saw tooth]]
+
+10. Other
+
+Example
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Other.png|alt=other]] 
+
+From these 10 center configurations, we created 10 databases of very high quality chess games and, after, the ten corresponding opening books.
+After that, we realized a first battery of 40 starting chess positions, each one to play with reversed colors.
+The positions are 4 for center type (so, 4x10 = 40) based on the
+1. performance of the move, more or less the ratio between the success of the move and the games where it has been played)
+2. probability of the move, more or less the ratio between the success of the move and the total number of games with the relative position.
+
+In particular,
+a) the first game maximize the performance for both
+b) the second game maximize the probability for both
+c) the third game maximize the performance for white and the probability for black 
+d) the forth game maximize the probability for white and the performance for black
+
+Obviously, proceeding from a to d, we increase the sharpness of the games.
+So, we have the testsuite40.pgn file in the TestSuiteCenterType folder.
+The other files are of less games taking only a), b) or c) games.
+We're not interested at all on very short games and we based on the formula on an old Fritz program manual:
+_M = 2 f t_
+
+where
+* M = Hash table size in kilobytes
+* f = clock frequence in MegaHertz
+* t= average time for move
+
+So, we didn't get under t = 60 seconds. For a chess game, we consider 30 moves.
+So, we used a standard time control of 30 minutes for each player on a game.
+The problem in that is the frequent zeitnot problem on the used chess gui (Arena).
+So, we used a bonus, based on the following formula:
+_ c=t+30b/60=t+b/2.c _
+
+where
+c = total time (minutes)  for each player without increment
+t = base time in minutes for a game and for each player
+b = the bonus(increment) in seconds,
+
+In our case, so, we have
+_c=30_ and, if we take, for example, t=25,
+we have the following equivalence:
+a 30 game (active chess) corresponds to a 25/10 game.
+We think this last is the best time mode to test the engine.
+
