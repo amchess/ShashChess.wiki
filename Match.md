@@ -102,7 +102,7 @@ We used then a standard time control of 30 minutes for each player on a game.
 The problem in that is the frequent zeitnot problem on the used chess gui (Arena).
 So, we used a bonus, based on the following formula:
 
-_ c=t+30b/60=t+b/2.c _
+_c=t+30b/60=t+b/2.c_
 
 where
 
