@@ -85,7 +85,7 @@ We're not interested at all on very short games and we based on the formula on a
 _M = 2 f t_
 
 where
-* M = Hash table size in kilobytes
+* M = hash table size in kilobytes
 * f = clock frequence in MegaHertz
 * t= average time for move
 
