@@ -85,7 +85,8 @@ d) the forth game maximize the probability for white and the performance for bla
 Obviously, proceeding from a to d, we increase the sharpness of the games.
 So, we have the testsuite40.pgn file in the TestSuiteCenterType folder.
 The other files are of less games taking only a), b) or c) games.
-We're not interested at all on very short games and we based on the formula on an old Fritz program manual:
+
+_We're not interested at all on very short games_ and we based on the formula on an old Fritz program manual:
 
 _M = 2 f t_
 
