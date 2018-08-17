@@ -73,36 +73,48 @@ The positions are 4 for center type (so, 4x10 = 40) based on the
 2. probability of the move, more or less the ratio between the success of the move and the total number of games with the relative position.
 
 In particular,
+
 a) the first game maximize the performance for both
+
 b) the second game maximize the probability for both
+
 c) the third game maximize the performance for white and the probability for black 
+
 d) the forth game maximize the probability for white and the performance for black
 
 Obviously, proceeding from a to d, we increase the sharpness of the games.
 So, we have the testsuite40.pgn file in the TestSuiteCenterType folder.
 The other files are of less games taking only a), b) or c) games.
 We're not interested at all on very short games and we based on the formula on an old Fritz program manual:
+
 _M = 2 f t_
 
 where
+
 * M = hash table size in kilobytes
+
 * f = clock frequence in MegaHertz
+
 * t= average time for move
 
 So, we didn't get under t = 60 seconds. For a chess game, we consider 30 moves.
-So, we used a standard time control of 30 minutes for each player on a game.
+We used then a standard time control of 30 minutes for each player on a game.
 The problem in that is the frequent zeitnot problem on the used chess gui (Arena).
 So, we used a bonus, based on the following formula:
+
 _ c=t+30b/60=t+b/2.c _
 
 where
-c = total time (minutes)  for each player without increment
-t = base time in minutes for a game and for each player
-b = the bonus(increment) in seconds,
+
+* c = total time (minutes)  for each player without increment
+* t = base time in minutes for a game and for each player
+* b = the bonus(increment) in seconds,
 
 In our case, so, we have
+
 _c=30_ and, if we take, for example, t=25,
+
 we have the following equivalence:
-a 30 game (active chess) corresponds to a 25/10 game.
-We think this last is the best time mode to test the engine.
+a 30 game (active chess) corresponds to a _25/10 game_.
+We think this last is the best time control to test the engine in a match.
 
