@@ -115,6 +115,6 @@ In our case, so, we have
 _c=30_ and, if we take, for example, t=25,
 
 we have the following equivalence:
-a 30 game (active chess) corresponds to a _25/10 game_.
+a _30_ game (active chess) corresponds to a _25/10 game_.
 We think this last is the best time control to test the engine in a match.
 
