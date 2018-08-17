@@ -100,7 +100,7 @@ where
 
 So, we didn't get under t = 60 seconds. For a chess game, we consider 30 moves.
 We used then a standard time control of 30 minutes for each player on a game.
-The problem in that is the frequent zeitnot problem on the used chess gui (Arena).
+The problem in this is the frequent zeitnot problem on the used chess gui (Arena).
 So, we used a bonus, based on the following formula:
 
 _c=t+30b/60=t+b/2.c_
