@@ -1,6 +1,6 @@
 # Test an engine against another
 The best way is by a match based on a number of starting positions.
-These positions must be carefully chosen and, for that, we have to have the goal
+These positions must be carefully chosen and, for this, we have to have the goal
 to test the two engines on the highest number of different strategic situations.
 Because the positions are from opening phase, we considered the following center type's configurations well known in chess literature:
 
@@ -44,9 +44,9 @@ Example
 
 7. Classical
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Classical.png|alt=classical]]
-
 Example
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Classical.png|alt=classical]]
 
 8. Isolated pawn
 
@@ -67,7 +67,7 @@ Example
 [[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Other.png|alt=other]] 
 
 From these 10 center configurations, we created 10 databases of very high quality chess games and, after, the ten corresponding opening books.
-After that, we realized a first battery of 40 starting chess positions, each one to play with reversed colors.
+After, we realized a first battery of 40 starting chess positions, each one to play with reversed colors.
 The positions are 4 for center type (so, 4x10 = 40) based on the
 1. performance of the move, more or less the ratio between the success of the move and the games where it has been played)
 2. probability of the move, more or less the ratio between the success of the move and the total number of games with the relative position.
@@ -83,10 +83,17 @@ c) the third game maximize the performance for white and the probability for bla
 d) the forth game maximize the probability for white and the performance for black
 
 Obviously, proceeding from a to d, we increase the sharpness of the games.
-So, we have the testsuite40.pgn file in the TestSuiteCenterType folder.
-The other files are of less games taking only a), b) or c) games.
+So, we have in the [TestSuiteCenterType](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/) folder
 
-_We're not interested at all on very short games_ and we based on the formula on an old Fritz program manual:
+1. the [TestSuite40.pgn](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/TestSuite40.pgn) file with a, b, c and d.
+2. the [TestSuite30.pgn](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/TestSuite30.pgn) file with a, b and c.
+3. the [TestSuite20.pgn](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/TestSuite20.pgn) file with a and b.
+4. the [TestSuite10.pgn](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/TestSuite10.pgn) file with a.
+
+Clearly, from 1 to 4, we have to choice a longer time control.
+_We're not interested at all on very short games_.
+So, we used only 4: the Test Suite with 10 games (so, a match of 20 games).
+We based on the formula on an old Fritz program manual:
 
 _M = 2 f t_
 
