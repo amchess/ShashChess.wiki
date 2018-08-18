@@ -92,7 +92,7 @@ So, we have in the [TestSuiteCenterType](https://github.com/amchess/ShashChess/b
 
 Clearly, from 1 to 4, we have to choice a longer time control.
 
-_We're not interested at all on very short games_.
+_We're not interested at all in very short games_.
 
 So, we used only 4: the Test Suite with 10 games (so, a match of 20 games).
 
