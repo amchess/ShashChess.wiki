@@ -91,8 +91,11 @@ So, we have in the [TestSuiteCenterType](https://github.com/amchess/ShashChess/b
 4. the [TestSuite10.pgn](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/TestSuite10.pgn) file with a.
 
 Clearly, from 1 to 4, we have to choice a longer time control.
+
 _We're not interested at all on very short games_.
+
 So, we used only 4: the Test Suite with 10 games (so, a match of 20 games).
+
 We based on the formula on an old Fritz program manual:
 
 _M = 2 f t_
@@ -120,9 +123,12 @@ where
 
 In our case, so, we have
 
-_c=30_ and, if we take, for example, t=25,
+_c=30_ 
+
+and, if we take, for example, t=25,
 
 we have the following equivalence:
+
 a _30_ game (active chess) corresponds to a _25/10 game_.
 We think this last is the best time control to test the engine in a match.
 
