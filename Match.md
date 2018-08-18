@@ -69,7 +69,7 @@ Example
 From these 10 center configurations, we created 10 databases of very high quality chess games and, after, the ten corresponding opening books.
 After, we realized a first battery of 40 starting chess positions, each one to play with reversed colors.
 The positions are 4 for center type (so, 4x10 = 40) based on the
-1. performance of the move, more or less the ratio between the success of the move and the games where it has been played)
+1. performance of the move, more or less the ratio between the success of the move and the games where it has been played
 2. probability of the move, more or less the ratio between the success of the move and the total number of games with the relative position.
 
 In particular,
