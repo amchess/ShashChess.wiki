@@ -96,7 +96,7 @@ _We're not interested at all in very short games_.
 
 So, we used only 4: the Test Suite with 10 games (so, a match of 20 games).
 
-We based on the formula on an old Fritz program manual:
+We built on the formula in an old Fritz program manual:
 
 _M = 2 f t_
 
