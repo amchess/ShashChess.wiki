@@ -1,0 +1,17 @@
+* [CFish9 vs Stockfish9](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Cfish-Stockfish.pgn)
+
+![CFish9-STockfish9](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/CFish9-Stockfish9.png)
+
+* [ShashChess Pro 3.0 vs Stockfish08012018](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChessPro3.0-Stockfish08012018.pgn)
+
+![ShashChess Pro 3.0 - Stockfish08012018](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChessPro3.0-Stockfish_180801.png)
+
+* [ShashChess Pro 3.0 vs Sugar03082018](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChessPro3.0-Sugar03082018.pgn)
+
+![ShashChess Pro 3.0 - Sugar03082018](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChessPro3.0-Sugar20180803.png)
+
+
+
+_N.B. This test was very difficult because we think this particular Sugar's version has some problems with the Montecarlo's patch. This causes very frequent chrashes of the engine. The other releases have eliminated this problem._
+
+
