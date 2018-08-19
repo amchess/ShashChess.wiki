@@ -132,3 +132,4 @@ we have the following equivalence:
 a _30_ game (active chess) corresponds to a _25/10 game_.
 We think this last is the best time control to test the engine in a match.
 
+[Matches (in progress)](https://github.com/amchess/ShashChess/wiki/Matches)
