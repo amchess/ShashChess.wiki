@@ -15,3 +15,7 @@
 _N.B. This test was very difficult because we think this particular Sugar's version has some problems with the Montecarlo's patch. This causes very frequent chrashes of the engine. The other releases have eliminated this problem._
 
 
+* [ShashChess Pro 3.0 - Komodo 12.1.1](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChessPro3.0-Komodo12.1.1.pgn)
+
+![ShashChess Pro 3.0 - Komodo 12.1.1](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Shashchess-Komodo.png)
+
