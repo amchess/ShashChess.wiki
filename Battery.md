@@ -10,4 +10,4 @@ In this manner,
 2. even not considering the match, the number and % of resolved positions, total and for each type, can give us 
 a lot of informations about an engine style. In particular, for ShashChess, we can test the style's options (Tal, Capablanca, Petrosian or mixed).
 
-[Results](https://github.com/amchess/ShashChess/wiki/testsuiteresults)
+[Results](https://github.com/amchess/ShashChess/wiki/test-suite-results)
