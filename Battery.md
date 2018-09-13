@@ -9,3 +9,4 @@ In this manner,
 1. if the test by the match is even, we can use this to compare the two engines strength
 2. even not considering the match, the number and % of resolved positions, total and for each type, can give us 
 a lot of informations about an engine style. In particular, for ShashChess, we can test the style's options (Tal, Capablanca, Petrosian or mixed).
+[Results](https://github.com/amchess/ShashChess/wiki/testsuiteresults)
