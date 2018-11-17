@@ -23,3 +23,8 @@ _N.B. This test was very difficult because we think this particular Sugar's vers
 
 ![Stockfish - CorChess (09-17-2018)](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Corchess-Stockfish.png)
 
+
+* [Stockfish121118vsShashChess4.0](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Stockfish121118vsShashChess4.0.pgn)
+
+![Stockfish121118vsShashChess4.0](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Stockfish121118vsShashChess4.0.png)
+
