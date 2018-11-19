@@ -23,3 +23,8 @@ _N.B. This test was very difficult because we think this particular Sugar's vers
 
 ![Stockfish121118vsShashChess4.0](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Stockfish121118vsShashChess4.0.png)
 
+* [Shashchess4.0-Komodo12.2.2](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Shashchess4.0-Komodo12.2.2.pgn)
+
+![Shashchess4.0-Komodo12.2.2](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Shashchess4.0-Komodo12.2.2.png)
+
+
