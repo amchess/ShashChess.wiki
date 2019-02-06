@@ -37,3 +37,8 @@ _N.B. This test was very difficult because we think this particular Sugar's vers
 ![ShashChess6.0MCTS-Stockfish220119](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.0MCTS-Stockfish220119.PNG)
 
 
+* [ShashChess6.1.2-Komodo12.3](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.1.2-Komodo12.3.pgn)
+
+![ShashChess6.1.2-Komodo12.3](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.1.2-Komodo12.3.PNG)
+
+
