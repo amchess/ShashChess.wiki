@@ -44,6 +44,6 @@ _N.B. This test was very difficult because we think this particular Sugar's vers
 
 * [ShashChess6.2.4-Stockfish080219](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.2.4-Stockfish080219.pgn)
 
-![ShashChess6.2.4-Stockfish080219](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.2.4-Stockfish080219.PNG)
+![ShashChess6.2.4-Stockfish080219](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.2.4-Stockfish080219.png)
 
 
