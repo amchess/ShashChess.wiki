@@ -5,6 +5,8 @@ A serious test of a modern chess engine must be made by
 
 We made this on the ShashChess chess engine.
 
-The official tester is [Maurizio Platino](https://www.iccf.com/player?id=241094), a CCE and CCM ICCF player.
+The official testers are
+1. [Maurizio Platino](https://www.iccf.com/player?id=241094), a CCE and CCM ICCF player.
+2. Maurizio Colbacchini 1N FSI
 
 We are obviously open to others voluntaries.
