@@ -5,4 +5,4 @@
 
 [Tests](https://github.com/amchess/ShashChess/wiki/Tests)
 
-[They say about him...](https://github.com/amchess/ShashChess/wiki/SayAbout)
+[They say about him...](https://github.com/amchess/ShashChess/wiki/They-say-about-him)
