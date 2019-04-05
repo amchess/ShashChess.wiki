@@ -29,17 +29,17 @@ _N.B. This test was very difficult because we think this particular Sugar's vers
 
 * [ShashChess6.0-Stockfish220119](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.0-Stockfish220119.pgn)
 
-![ShashChess6.0-Stockfish220119](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.0-Stockfish220119.PNG)
+![ShashChess6.0-Stockfish220119](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.0-Stockfish220119.png)
 
 
 * [ShashChess6.0MCTS-Stockfish220119](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.0MCTS-Stockfish220119.pgn)
 
-![ShashChess6.0MCTS-Stockfish220119](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.0MCTS-Stockfish220119.PNG)
+![ShashChess6.0MCTS-Stockfish220119](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.0MCTS-Stockfish220119.png)
 
 
 * [ShashChess6.1.2-Komodo12.3](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.1.2-Komodo12.3.pgn)
 
-![ShashChess6.1.2-Komodo12.3](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.1.2-Komodo12.3.PNG)
+![ShashChess6.1.2-Komodo12.3](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.1.2-Komodo12.3.png)
 
 
 * [ShashChess6.2.4-Stockfish080219](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess6.2.4-Stockfish080219.pgn)
