@@ -1,5 +1,5 @@
-* [ShashChess8.0-Stockfish03302019](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess8.0-Stockfish03302019.pgn)
+* [Matchplay 2019A]()
 
-![ShashChess8.0-Stockfish03302019](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess8.0-Stockfish03302019.png)
+![ShashChess8.0-Stockfish03302019](http://talkchess.com/forum3/viewtopic.php?f=6&t=70365&p=795676&hilit=shashchess#p795676)
 
 
