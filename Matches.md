@@ -1,1 +1,7 @@
-* [Matchplay 2019A](http://talkchess.com/forum3/viewtopic.php?f=6&t=70365&p=795676&hilit=shashchess#p795676)
+[ShashChess-LC0](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess9.0-lc0.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess-lc0.PNG)
+
+[ShashChess-FatFritz](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess9.0-FatFritz.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess-FatFritz.PNG)
