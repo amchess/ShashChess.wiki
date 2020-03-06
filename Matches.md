@@ -1,6 +1,6 @@
-[01252020ShashChess-Stockfish](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/01252020ShashChess-Stockfish.pgn)
+[ShashChess11-Stockfish030520](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess11-Stockfish030520.pgn)
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/01262020ShashChess-Stockfish.PNG)
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess11-Stockfish030520.PNG)
 
 [ShashChess-LC0](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess9.0-lc0.pgn)
 
