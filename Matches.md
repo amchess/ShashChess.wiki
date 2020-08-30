@@ -1,3 +1,7 @@
+[ShashChess13.2vsSStockfish08282020](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/070720ShashChess-Stockfish.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess30082020vsStockfish08282020.PNG)
+
 [ShashChess07232020vsShashChessNNUE1.0](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess07232020vsShashChessNNUE1.0.pgn)
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess07232020vsShashChessNNUE1.0.PNG)
