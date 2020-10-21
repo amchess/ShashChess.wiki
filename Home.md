@@ -5,6 +5,6 @@
 
 [Tests](https://github.com/amchess/ShashChess/wiki/Tests)
 
-[They say about him...](https://github.com/amchess/ShashChess/wiki/They-say-about-him)
+[They say about it...](https://github.com/amchess/ShashChess/wiki/They-say-about-it)
 
 [Events...](https://github.com/amchess/ShashChess/wiki/Events)
