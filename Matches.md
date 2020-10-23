@@ -1,10 +1,11 @@
+[Stockfish10-17-2020vsShashChessPro1.1](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Stockfish10-17-2020vsShashChessPro1.1-10-19-2020.pgn)
+Each engine 30 cores, 8GB HashTables no opening books 25/10 Thanks to Marc Greenhaw
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Stockfish10-17-2020vsShashChessPro1.1-10-19-2020.png)
+
 [ShashChess13.2vsSStockfish08282020](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/070720ShashChess-Stockfish.pgn)
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess30082020vsStockfish08282020.PNG)
-
-[ShashChess07232020vsShashChessNNUE1.0](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess07232020vsShashChessNNUE1.0.pgn)
-
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess07232020vsShashChessNNUE1.0.PNG)
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/070720ShashChess-Stockfish.PNG)
 
 [08-07-2020ShashChess-Stockfish](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/070720ShashChess-Stockfish.pgn)
 
