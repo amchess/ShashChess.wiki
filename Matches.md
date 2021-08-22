@@ -1,5 +1,4 @@
-[08202021ShashChess-Stockfish]
-(https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/08202021ShashChess-Stockfish.pgn)
+[08202021ShashChess-Stockfish](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/08202021ShashChess-Stockfish.pgn)
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/08202021ShashChess-Stockfish.PNG)
 
