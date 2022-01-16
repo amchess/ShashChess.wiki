@@ -1,3 +1,12 @@
+[ShashChess20.2VSStockfish011622](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess20.2VSStockfish011622.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess20.2VSStockfish011622.PNG)
+
+[ShashChess19.3VSDragonByKomodo2.5.1](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess19.3VSDragonByKomodo2.5.1.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess19.3VSDragonByKomodo2.5.1.PNG)
+
+
 [ShashChess20VSStockfish111721](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess20VSStockfish111721.pgn)
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess20VSStockfish111721.PNG)
