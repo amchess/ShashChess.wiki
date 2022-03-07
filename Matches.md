@@ -1,3 +1,11 @@
+[Default070322](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Default070322.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Default070322.PNG)
+
+[GoldDigger070322](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/GoldDigger070322.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/GoldDigger070322.PNG)
+
 [ShashChess20.2VSStockfish011622](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess20.2VSStockfish011622.pgn)
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess20.2VSStockfish011622.PNG)
