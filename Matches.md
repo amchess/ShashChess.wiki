@@ -1,4 +1,12 @@
-[Default070322](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Default070322.pgn)
+[ShashChess22vsStockfish042222](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess22vsStockfish042222.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess22vsStockfish042222.PNG)
+
+[ShashChess22GDvsStockfish042222](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess22GDvsStockfish042222.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess22GDvsStockfish042222.PNG)
+
+[ShashChess22GDvsStockfish042222](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess22GDvsStockfish042222.pgn)
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Default070322.PNG)
 
