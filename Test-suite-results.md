@@ -1,3 +1,7 @@
+[072422](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/072422.ods)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/072422.PNG)
+
 [042822](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/042822.ods)
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/042822.PNG)
