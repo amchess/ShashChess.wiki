@@ -9,6 +9,6 @@
 
 [ShashChess9.0(without nnue: only a reinforced learning cycle)-lc0](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess9.0-lc0.pgn)
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess9.0-lc0.PNG)
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess-lc0.PNG)
 
 
