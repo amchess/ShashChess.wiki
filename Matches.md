@@ -7,7 +7,7 @@
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess23GoldDiggervsStockfish071322.PNG)
 
 
-[ShashChess9.0(without nnue: only a reinforced learning cycle)-lc0](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess9.0-lc0.pgn)
+[11/2011: ShashChess9.0(without nnue: only a standard reinforced learning cycle)-lc0](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess9.0-lc0.pgn)
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess-lc0.PNG)
 
