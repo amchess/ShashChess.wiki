@@ -1,3 +1,9 @@
+Stockfish vs ShashChess + experience (standard & q-learning) on the first position of the 10 test suite:
+
+[StockfishVSShashChessStandardQ.pgn](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/StockfishVSShashChessStandardQ.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/StockfishVSShashChessStandardQ.PNG)
+
 [ShashChess23StandardvsStockfish071322](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess23StandardvsStockfish071322.pgn)
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess23StandardvsStockfish071322.PNG)
