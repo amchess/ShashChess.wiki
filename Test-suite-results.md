@@ -1,23 +1,17 @@
-[072422](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/072422.ods)
+[Hard Positions 2022](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/HardPositions2022.xslx)
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/072422.PNG)
+**Technical specs**
 
-[042822](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/042822.ods)
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/TechnicalSpecs.PNG)
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/042822.PNG)
+**Elo Stats**
 
-[070322TestSuite](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/070322TestSuite.ods)
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/EloStats.PNG)
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/070322.PNG)
+**By Shashin theory classification**
 
-[011622TestSuite](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/011622TestSuite.xlsx)
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashinTheory.PNG)
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/011622.PNG)
-
-[111721TestSuite](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/111721.xlsx)
-
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/111721.PNG)
-
-Thanks to Damir Desevac
+Thanks to Christian Koch
 
 
