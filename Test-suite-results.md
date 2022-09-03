@@ -1,4 +1,4 @@
-[Hard Positions 2022](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/HardPositions2022.xslx)
+[Hard Positions 2022](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/HardPositions2022.xlsx)
 
 **Technical specs**
 
