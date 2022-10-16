@@ -12,6 +12,3 @@
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashinTheory.PNG)
 
-Thanks to Christian Koch
-
-
