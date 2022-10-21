@@ -4,3 +4,12 @@ Laptop i7 f=2808Mhz, 4 threads, 2GB Hashtables Time Control=25minutes+10seconds 
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChessStandardvsStockfish.PNG)
 
+
+Desktop pc Intel(R) Xeon(R) f=2701Mhz, 22 threads, 8GB Hashtables Time Control=25minutes+10seconds no syzygy
+ 
+[ShashChess25.1StandardvsMTCS](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess25.1StandardvsMTCS.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess25.1StandardvsMTCS.PNG)
+
+
+
