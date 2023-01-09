@@ -1,12 +1,12 @@
 Laptop i7 f=2808Mhz, 4 threads, 2GB Hashtables Time Control=25minutes+10seconds 6 mens syzygy
 
-[ShashChess27.1vsStockfish](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/StockfishVSShashChess27Standard.pgn)
+[ShashChess27.1vsStockfish](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/StockfishvsShashChess27.1Standard.pgn)
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/StockfishVSShashChess27Standard.PNG)
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/StockfishvsShashChess27.1Standard.PNG)
 
-[ShashChess27GDvsStockfish](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/StockfishVSShashChess27GD.pgn)
+[ShashChess27GDvsStockfish](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/StockfishvsShashChess27.1GD.pgn)
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/StockfishVSShashChess27GD.PNG)
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/StockfishvsShashChess27.1GD.PNG)
 
 
 Laptop i7 f=2808Mhz, 4 threads, 2GB Hashtables Time Control=25minutes+10seconds 6 mens syzygy
