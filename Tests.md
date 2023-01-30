@@ -8,5 +8,6 @@ We made this on the ShashChess chess engine.
 The official testers are
 1. [Maurizio Platino](https://www.iccf.com/player?id=241094), a CCE and CCM ICCF player.
 2. Maurizio Colbacchini 1N FSI
+3. Afro Ambranelli, Correspondence Chess Master
 
 We are obviously open to others voluntaries.
