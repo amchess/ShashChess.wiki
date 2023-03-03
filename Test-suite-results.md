@@ -1,24 +1,11 @@
-[ShashChess 28](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/HardPositions2022ShashChess28.xlsx)
+[ShashChess 29](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/HardPositions2022ShashChess29.xlsx)
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/Summary28.PNG)
-
-**By Shashin theory classification**
-
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashinTheory28.PNG)
-
-**Technical specs**
-
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/TechnicalSpecs28.PNG)
-
-
-[ShashChess 27](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/HardPositions2022ShashChess27.xlsx)
-
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/Summary27.PNG)
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/Summary29.PNG)
 
 **By Shashin theory classification**
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashinTheory27.PNG)
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashinTheory29.PNG)
 
 **Technical specs**
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/TechnicalSpecs27.PNG)
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/TechnicalSpecs29.PNG)
