@@ -10,4 +10,4 @@
 
 **Technical specs**
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/TechnicalSpecs.PNG)
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/TechnicalSpecs26.PNG)
