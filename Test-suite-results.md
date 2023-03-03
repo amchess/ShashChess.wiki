@@ -1,5 +1,7 @@
 [ShashChess 29](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/HardPositions2022ShashChess29.xlsx)
 
+**Summary**
+
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/Summary29.PNG)
 
 **By Shashin theory classification**
