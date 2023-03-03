@@ -1,3 +1,10 @@
+Laptop i7 f=2808Mhz, 4 threads, 2GB Hashtables Time Control=25minutes+10seconds 6 mens syzygy
+
+[ShashChess29vsStockfishDev](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess29vsStockfishDev.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess29vsStockfishDev.PNG)
+
+
 Laptop i7-9750 f=2592Mhz, 6 threads, 2GB Hashtables Time Control=25minutes+10seconds 6 mens syzygy (thanks to the correspondence chess master Afro Ambranelli)
 
 [ShashChess28VSStockfishDev](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess28VSStockfishDev.pgn)
