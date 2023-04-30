@@ -67,7 +67,7 @@ Example
 
 [[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroHedgehog.png|alt=Hedgehog]] 
 
-Those 10 positions are from [100 ones](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Test10Afro.pgn) covering perhaps all opening theory, from more general to more specific chess characteristics.
+Those 10 positions are from [100 ones](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Test-100-2023.pgn) covering perhaps all opening theory, from more general to more specific chess characteristics.
 We're not interested at all in very short games.
 For LTC, we built on the formula in an old Fritz program manual:
 
