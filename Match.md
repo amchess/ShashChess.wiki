@@ -2,101 +2,74 @@
 The best way is by a match based on a number of starting positions.
 These positions must be carefully chosen and, for this, we have to have the goal
 to test the two engines on the highest number of different strategic situations.
-Because the positions are from opening phase, we considered the following center type's configurations well known in chess literature:
+Because the positions are from opening phase, we considered the following center type's configurations well known in chess literature in a [20 games match](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Test10Afro.pgn).
+Every position is one of the sharpest for the corresponding characteristics, based on the win probability concept (Caos-Low Tal position: see the readme):
 
-1. Closed
+1. Classical c3
 
 Example 
 
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Closed.png|alt=closed]]
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroClassicalc3.png|alt=Classicalc3]]
 
-2. Open
-
-Example
-
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Open.png|alt=open]]
-
-3. Mobile
+2. Mobile d3e4
 
 Example
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Mobile.png|alt=mobile]]
 
-4. Static
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroMobiled3e4.png|alt=Mobiled3e4]]
 
-Example
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Static.png|alt=static]]
-
-5. Hanging pawns
+3. Saw Tooth Slav
 
 Example
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Hanging.png|alt=hanging]]
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroSawToothSlav.png|alt=SawToothSlav]]
 
-6. Small
-
-Example
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Small.png|alt=small]]
-
-7. Classical
+4. Hanging
 
 Example
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Classical.png|alt=classical]]
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroHanging.png|alt=Hanging]]
 
-8. Isolated pawn
-
-Example
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Isolated.png|alt=isolated]]
-
-9. Saw Tooth
+5. Panov
 
 Example
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Sawtooth.png|alt=saw tooth]]
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroPanov.png|alt=panov]]
 
-10. Other
+6. Carlsbad
 
 Example
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Other.png|alt=other]] 
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroCarlsbad.png|alt=Carlsbad]]
 
-From these 10 center configurations, we created 10 databases of very high quality chess games and, after, the ten corresponding opening books.
-After, we realized a first battery of 40 starting chess positions, each one to play with reversed colors.
-The positions are 4 for center type (so, 4x10 = 40) based on the
-1. performance of the move, more or less the ratio between the success of the move and the games where it has been played
-2. probability of the move, more or less the ratio between the success of the move and the total number of games with the relative position.
+7. French e5f4d5e6
 
-In particular,
+Example
 
-a) the first game maximize the performance for both
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroFrenche5f4d5e6.png|alt=Frenche5f4d5e6]]
 
-b) the second game maximize the probability for both
+8. Benoni f4
 
-c) the third game maximize the performance for white and the probability for black 
+Example
 
-d) the forth game maximize the probability for white and the performance for black
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroBenonif4.png|alt=Benonif4]]
 
-Obviously, proceeding from a to d, we increase the sharpness of the games.
-So, we have in the [TestSuiteCenterType](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/) folder
+9. Sicilian Najdorf
 
-1. the [TestSuite40.pgn](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/TestSuite40.pgn) file with a, b, c and d.
-2. the [TestSuite30.pgn](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/TestSuite30.pgn) file with a, b and c.
-3. the [TestSuite20.pgn](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/TestSuite20.pgn) file with a and b.
-4. the [TestSuite10.pgn](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/TestSuite10.pgn) file with a.
+Example
 
-Clearly, from 1 to 4, we have to choice a longer time control.
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroSicilianNajdorf.png|alt=SicilianNajdorf]]
 
-_We're not interested at all in very short games_.
+10. Hedgehog
 
-So, we used only 4: the Test Suite with 10 games (so, a match of 20 games).
+Example
 
-We built on the formula in an old Fritz program manual:
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroHedgehog.png|alt=Hedgehog]] 
+
+Those 10 positions are from [100 ones](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Test10Afro.pgn) covering perhaps all opening theory, from more general to more specific chess characteristics.
+We're not interested at all in very short games.
+For LTC, we built on the formula in an old Fritz program manual:
 
 _M = 2 f t_
 
