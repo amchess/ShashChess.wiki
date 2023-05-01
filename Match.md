@@ -71,11 +71,13 @@ Those 10 positions are from [100 ones](https://github.com/amchess/ShashChess/blo
 We're not interested at all in very short games.
 For LTC, we built on the formula in an old Fritz program manual:
 
-_M = 2 f t_
+_M = 2 n f t_
 
 where
 
 * M = hash table size in kilobytes
+
+* n= threads number (real cores for a laptop, logical -2 for desktop pc)
 
 * f = clock frequence in MegaHertz
 
