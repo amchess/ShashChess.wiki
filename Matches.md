@@ -1,3 +1,8 @@
+[ShashChess33vsStockfishDev](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess33vsStockfishDev.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess33vsStockfishDev.PNG)
+
+
 [ShashChess32vsStockfishDev](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess32vsStockfishDev.pgn)
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess32vsStockfishDev.PNG)
