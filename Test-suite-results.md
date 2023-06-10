@@ -12,6 +12,10 @@
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashChess33/TechnicalSpecifications33.png)
 
+N.B.
+ShashChess Two Steps is ShashChess that already knows the position type and sets the personality accordingly.
+As you can see, further confirmation of the extreme effectiveness of Shashin's theory.
+
 
 [ShashChess GZ](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashChess33/HardPositions.ods)
 
