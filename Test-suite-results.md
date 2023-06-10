@@ -38,6 +38,8 @@
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashinTheory31.1.PNG)
 
-**Technical specs**
+N.B.
+ShashChess Two Steps is ShashChess that already knows the position type and sets the personality accordingly.
+As you can see, further confirmation of the extreme effectiveness of Shashin's theory.
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/TechnicalSpecs31.1.PNG)
