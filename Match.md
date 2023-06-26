@@ -2,7 +2,7 @@
 The best way is by a match based on a number of starting positions.
 These positions must be carefully chosen and, for this, we have to have the goal
 to test the two engines on the highest number of different strategic situations.
-Because the positions are from opening phase, we considered the following center type's configurations well known in chess literature in a [20 games match](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Test10Afro.pgn).
+Because the positions are from opening phase, we considered the following center type's configurations well known in chess literature in a [20 games match](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Test10Afro240623.pgn).
 Every position is one of the sharpest for the corresponding characteristics, based on the win probability concept (Caos-Low Tal position: see the readme):
 
 1. Classical c3
