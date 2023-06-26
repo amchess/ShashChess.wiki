@@ -5,67 +5,67 @@ to test the two engines on the highest number of different strategic situations.
 Because the positions are from opening phase, we considered the following center type's configurations well known in chess literature in a [20 games match](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Test10Afro240623.pgn).
 Every position is one of the sharpest for the corresponding characteristics, based on the win probability concept (Caos-Low Tal position: see the readme):
 
-1. Classical c3
+1. Alechin
 
 Example 
 
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroClassicalc3.png|alt=Classicalc3]]
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Alechin.png|alt=Alechin]]
 
-2. Mobile d3e4
-
-Example
-
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroMobiled3e4.png|alt=Mobiled3e4]]
-
-3. Saw Tooth Slav
+2. Trompowsky
 
 Example
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroSawToothSlav.png|alt=SawToothSlav]]
 
-4. Hanging
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Trompowsky.png|alt=Trompowsky]]
 
-Example
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroHanging.png|alt=Hanging]]
-
-5. Panov
+3. Benoni
 
 Example
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroPanov.png|alt=panov]]
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Benoni.png|alt=Benoni]]
 
-6. Carlsbad
-
-Example
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroCarlsbad.png|alt=Carlsbad]]
-
-7. French e5f4d5e6
+4. Ruy Lopez
 
 Example
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroFrenche5f4d5e6.png|alt=Frenche5f4d5e6]]
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/RuyLopez.png|alt=RuyLopez]]
 
-8. Benoni f4
-
-Example
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroBenonif4.png|alt=Benonif4]]
-
-9. Sicilian Najdorf
+5. King's Indian
 
 Example
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroSicilianNajdorf.png|alt=SicilianNajdorf]]
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/KingsIndian.png|alt=KingsIndian]]
 
-10. Hedgehog
+6. Pirc
 
 Example
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/AfroHedgehog.png|alt=Hedgehog]] 
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Pirc.png|alt=Pirc]]
+
+7. French
+
+Example
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/French.png|alt=French]]
+
+8. Sicilian
+
+Example
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Sicilian.png|alt=Sicilian]]
+
+9. Dutch
+
+Example
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Dutch.png|alt=Dutch]]
+
+10. Caro-Kann
+
+Example
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/CaroKann.png|alt=CaroKann]] 
 
 Those 10 positions are from [100 ones](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Test-100-2023.pgn) covering perhaps all opening theory, from more general to more specific chess characteristics.
 We're not interested at all in very short games.
