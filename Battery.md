@@ -1,7 +1,7 @@
 # Test on a battery of positions
 
 Even if the modern chess engines are stronger and stronger, yet there are some difficult (hard) positions for them.
-So, we collected a battery of [(258)](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/HardPositions2022.epd) positions, classified based on Shashin's theory with a private application:
+So, we collected a battery of [(258)](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/258HardPositions.epd) positions, classified based on Shashin's theory with a private application:
 * 92	of Hard Tal/tactical type
 * 35  of Middle Tal/tactical type
 * 16	of Small Tal/tactical type 
