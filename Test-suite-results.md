@@ -1,12 +1,12 @@
-[ShashChess 33.1](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashChess33/HardPositionsShashChess33.1.ods)
+[ShashChess 33.1](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/HardPositionsShashChess33.1.ods)
 
 **By Shashin theory classification**
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashChess33/DetailShashinTheory062923.png)
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/DetailShashinTheory062923.png)
 
 **Technical specs**
 
-![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashChess33/TechnicalSpecifications.png)
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/TechnicalSpecifications.png)
 
 N.B.
 ShashChess Two Steps is ShashChess that already knows the position type and sets the personality accordingly.
