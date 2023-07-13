@@ -1,3 +1,16 @@
+[ShashChess33.2 MCTS2](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/HardPositionsShashChess33.2.ods)
+
+**By Shashin theory classification**
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/DetailShashinTheory071323.png)
+
+**Technical specs**
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/TechnicalSpecificationsEsacore.png)
+
+N.B. MCTS2 is ShashChess with 2 mcts threads. This is the optimal value found on this machine.
+
+
 [ShashChess 33.1](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/HardPositionsShashChess33.1.ods)
 
 **By Shashin theory classification**
