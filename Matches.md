@@ -1,3 +1,11 @@
+Laptop: Cpu(Mhz): 2592; 6 threads; Hash size(MB)=2048
+
+[ShashChess33.2vsShashChess33.2MCTS2](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Standard-MCTS2.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Standard-MCTS2.png)
+
+N.B. MCTS2 is ShashChess with 2 mcts threads. This is the optimal value found on this machine. 
+
 [ShashChess33.1vsStockfishDev](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess33.1vsStockfishDev.pgn)
 
 ![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess33.1vsStockfishDev.png)
