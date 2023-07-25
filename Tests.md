@@ -13,4 +13,4 @@ The official testers are
 We are obviously open to others voluntaries.
 
 # Handicap Mode
-[Test](https://github.com/amchess/ShashChess/wiki/Match)
+[Test](https://github.com/amchess/ShashChess/wiki/HandicapMode)
