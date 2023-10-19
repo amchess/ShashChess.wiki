@@ -1,3 +1,11 @@
+Laptop: Cpu(Mhz): 2400; 14 threads; Hash size(MB)=4096
+
+[DownFall Stockfish 16-ShashChess34](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/DownFallOctober2023.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/DownFallOctober2023.png)
+
+A great thanks to Afro Ambanelli.
+
 Laptop: Cpu(Mhz): 2592; 6 threads; Hash size(MB)=2048
 
 [ShashChess33.2vsShashChess33.2MCTS2](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Standard-MCTS2.pgn)
