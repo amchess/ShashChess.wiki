@@ -2,70 +2,57 @@
 The best way is by a match based on a number of starting positions.
 These positions must be carefully chosen and, for this, we have to have the goal
 to test the two engines on the highest number of different strategic situations.
-Because the positions are from opening phase, we considered the following center type's configurations well known in chess literature in a [20 games match](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Test10Afro240623.pgn).
+Because the positions are from opening phase, we considered the following center type's configurations well known in chess literature in a [20 games match](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/TestSuite10100723.pgn).
 Every position is one of the sharpest for the corresponding characteristics, based on the win probability concept (Caos-Low Tal position: see the readme):
 
-1. Alechin
-
-Example 
+1. Caro-Kann
 
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Alechin.png|alt=Alechin]]
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/1CaroKann.png|alt=Caro-Kann]]
 
-2. Trompowsky
+2. French
+
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/2French.png|alt=French]]
+
+3. Dutch
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/3Dutch.png|alt=Dutch]]
+
+4. Sicilian
+
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/4Sicilian.png|alt=Sicilian]]
+
+5. Ruy Lopez
+Example
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/5RuyLopez.png|alt=Ruy Lopez]]
+
+6. King's Indian
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/6KingsIndian.png|alt=King's Indian]]
+
+7. Nimzo Indian
+
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/7NimzoIndian.png|alt=Nimzo Indian]]
+
+8. Queen's Gambit
+
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/8QueensGambit.png|alt=Queen's Gambit]]
+
+9. Sicilian
 
 Example
 
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/9Sicilian.png|alt=Sicilian]]
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Trompowsky.png|alt=Trompowsky]]
-
-3. Benoni
-
-Example
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Benoni.png|alt=Benoni]]
-
-4. Ruy Lopez
+10. Trompowsky
 
 Example
 
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/RuyLopez.png|alt=RuyLopez]]
-
-5. King's Indian
-
-Example
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/KingsIndian.png|alt=KingsIndian]]
-
-6. Pirc
-
-Example
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Pirc.png|alt=Pirc]]
-
-7. French
-
-Example
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/French.png|alt=French]]
-
-8. Sicilian
-
-Example
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Sicilian.png|alt=Sicilian]]
-
-9. Dutch
-
-Example
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Dutch.png|alt=Dutch]]
-
-10. Caro-Kann
-
-Example
-
-[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/CaroKann.png|alt=CaroKann]] 
+[[https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/10Trompowsky.png|alt=Trompowsky]] 
 
 Those 10 positions are from [100 ones](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/Test-100-2023.pgn) covering perhaps all opening theory, from more general to more specific chess characteristics.
 We're not interested at all in very short games.
