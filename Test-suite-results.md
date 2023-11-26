@@ -1,3 +1,14 @@
+[ShashChess34.5 vs MCTS1,2,3](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashChessStandard34.5MCTS123.ods)
+
+**By Shashin theory classification**
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashChessStandard34.5MCTS123.png)
+
+**Technical specs**
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/TechnicalSpecs34.3.png)
+
+
 [ShashChess34.3](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/Stockfish16vsShashChess34.3vsShashChess34.3TwoSteps.ods)
 
 **By Shashin theory classification**
