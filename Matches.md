@@ -1,4 +1,11 @@
-Laptop: Cpu(Mhz): 2400; 14 threads; Hash size(MB)=4096
+Laptop: Cpu(Mhz): 2400; 4 threads; Hash size(MB)=2048
+
+[ShashChess 34.4 vs MCTS ](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/MCTSthreematch.pgn)
+
+![Summary](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/MCTSthreematch.png)
+
+A great thanks to Afro Ambanelli.
+
 
 [DownFall Stockfish 16-ShashChess34](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/DownFallOctober2023.pgn)
 
