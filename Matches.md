@@ -1,4 +1,4 @@
-Laptop: Cpu(Mhz): 2592; 6 threads; Hash size(MB)=2048
+Laptop: Cpu(Mhz): 2592; 6 threads; Hash size(MB)=2048 TC=25/10
 
 [Stockfish16.1vsShashChess35.1 ](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/Stockfish16.1vsShashChess35.1.pgn)
 
