@@ -1,9 +1,9 @@
 **ShashChess38 vs Stockfish Dev**
 [On the new 128 Hard Positions test suite](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/128a.epd)
 
-[ShashChess 38: 99/128](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashChess38.txt)
+[ShashChess 38: 97/128](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashChess38.txt)
 
-[Stockfish Dev: 77/128 So that, 22 less!](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/StockfishDev011525.txt)
+[Stockfish Dev: 75/128 So that, 22 less!](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/StockfishDev011525.txt)
 
 [ShashChess MCTS 6: 91/128](https://github.com/amchess/ShashChess/blob/master/tests/HardPositions/ShashChess38MCTS6.txt)
 
