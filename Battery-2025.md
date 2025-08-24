@@ -2,9 +2,9 @@ A test with a [new battery of 256 hard positions](https://github.com/amchess/Sha
 
 Solved positions:
 
-Stockfish_ **127**
+Stockfish: **127**
 
-ShashChess **140**
+ShashChess: **140**
 
 Detailed report:
 
