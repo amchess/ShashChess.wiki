@@ -8,10 +8,10 @@ ShashChess: **140**
 
 Detailed report:
 
-[ShashChess DashBoard](https://amchess.github.io/ShashChess/tests/HardPositions/072325Results/dashboard_ShashChess.html) 
+[ShashChess DashBoard](https://amchess.github.io/ShashChess/tests/HardPositions/Results/dashboard_ShashChess.html) 
 
-[Stockfish DashBoard](https://amchess.github.io/ShashChess/tests/HardPositions/072325Results/dashboard_Stockfish.html) 
+[Stockfish DashBoard](https://amchess.github.io/ShashChess/tests/HardPositions/Results/dashboard_Stockfish.html) 
 
-[Overview DashBoard](https://amchess.github.io/ShashChess/tests/HardPositions/072325Results/overview_dashboard.html)
+[Overview DashBoard](https://amchess.github.io/ShashChess/tests/HardPositions/Results/overview_dashboard.html)
 
-[Text report](https://amchess.github.io/ShashChess/tests/HardPositions/072325Results/text_report.txt)  
+[Text report](https://amchess.github.io/ShashChess/tests/HardPositions/Results/text_report.txt)  
