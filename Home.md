@@ -10,3 +10,5 @@
 [They say about it...](https://github.com/amchess/ShashChess/wiki/They-say-about-it)
 
 [Events...](https://github.com/amchess/ShashChess/wiki/Events)
+
+[Presentation](https://github.com/amchess/ShashChess/wiki/Presentazione-(Italian-language))
