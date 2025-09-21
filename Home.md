@@ -11,4 +11,4 @@
 
 [Events...](https://github.com/amchess/ShashChess/wiki/Events)
 
-[Presentation](https://github.com/amchess/ShashChess/wiki/Presentazione-(Italian-language))
+[Presentazione](https://github.com/amchess/ShashChess/wiki/Presentazione-(Italian-language))
