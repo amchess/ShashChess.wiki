@@ -1,4 +1,4 @@
-[ShashChess l'IA ribelle (Video)](https://youtu.be/IFTpavmNYLY)
+[The Physicist Chess Engine (Video)](https://youtu.be/WprDDolBeEI)
 
 [ShashChess Mind Map](https://raw.githubusercontent.com/amchess/ShashChess/master/doc/ShashChessMap.png)
 
