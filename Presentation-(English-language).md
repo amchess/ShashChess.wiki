@@ -4,8 +4,8 @@
 
 [Giving AI a Chess Soul ShashChess, Style Modulation, and the Quest for Statistical Significance (PodCast)](https://soundcloud.com/amchess/giving-ai-a-chess-soul)
 
-[Infographic Analysis](https://amchess.github.io/ShashChess/webpages/InfographicEn.html)
+[Infographic Analysis](https://amchess.github.io/ShashChess/webpages/infographicen.html)
 
-[ShashChess](https://amchess.github.io/ShashChess/webpages/ShashChessEn.html)
+[ShashChess](https://amchess.github.io/ShashChess/webpages/shashchessen.html)
 
 [Engine Analysis and Improvement Suggestions (PDF)](https://amchess.github.io/ShashChess/doc/EngineAnalysisandImprovementSuggestions.pdf)
