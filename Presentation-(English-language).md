@@ -1,11 +1,11 @@
 [ShashChess l'IA ribelle (Video)](https://youtu.be/IFTpavmNYLY)
 
-[Mappa Mentale ShashChess](https://raw.githubusercontent.com/amchess/ShashChess/master/doc/MappaMentale.png)
+[ShashChess Mind Map](https://raw.githubusercontent.com/amchess/ShashChess/master/doc/ShashChessMap.png)
 
-[ShashChess: La Fusione Tra Stockfish e la Teoria di Shashin Regge ai Test Statistici? (PodCast)](https://soundcloud.com/amchess/shashchess-la-fusione-tra)
+[Giving AI a Chess Soul ShashChess, Style Modulation, and the Quest for Statistical Significance (PodCast)](https://soundcloud.com/amchess/giving-ai-a-chess-soul)
 
-[Analisi Infografica](https://amchess.github.io/ShashChess/webpages/AnalisiInfografica.html)
+[Infographic Analysis](https://amchess.github.io/ShashChess/webpages/InfographicEn.html)
 
-[ShashChess](https://amchess.github.io/ShashChess/webpages/shashchess.html)
+[ShashChess](https://amchess.github.io/ShashChess/webpages/ShashChessEn.html)
 
-[Analisi Motore Scacchi ShashChess (PDF)](https://amchess.github.io/ShashChess/doc/Analisi%20Motore%20Scacchi%20ShashChess.pdf)
+[Engine Analysis and Improvement Suggestions (PDF)](https://amchess.github.io/ShashChess/doc/EngineAnalysisandImprovementSuggestions.pdf)
