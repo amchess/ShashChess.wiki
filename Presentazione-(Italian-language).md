@@ -1,6 +1,6 @@
 [ShashChess l'IA ribelle (Video)](https://youtu.be/IFTpavmNYLY)
 
-[Mappa Mentale ShashChess](https://amchess.github.io/ShashChess/doc/MappaMentale.png)
+[Mappa Mentale ShashChess]( https://github.com/amchess/ShashChess/blob/master/doc/MappaMentale.png)
 
 [ShashChess: La Fusione Tra Stockfish e la Teoria di Shashin Regge ai Test Statistici? (PodCast)](https://soundcloud.com/amchess/shashchess-la-fusione-tra)
 
