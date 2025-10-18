@@ -6,5 +6,6 @@ So, 300 games. Both engines with 4 threads.
  
                      
 ShashChess   +10  +66/=177/-57 51.50%  154.5/300
+
 Stockfish    -10  +57/=177/-66 48.50%  145.5/300
 
