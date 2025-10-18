@@ -2,7 +2,7 @@ A test with a [new battery of 256 hard positions](https://github.com/amchess/Sha
 
 Solved positions:
 
-Stockfish: **127**
+Stockfish: **113**
 
 ShashChess: **140**
 
