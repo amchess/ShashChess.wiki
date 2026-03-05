@@ -4,7 +4,9 @@
 
 Beyond raw strength, Version 41 introduces specialized modes for tactical analysis, a completely overhauled evaluation output designed for human learning, and—crucially—official international validation of its originality.
 
-## 1. International Validation: WCCC Santiago
+## 1. International Validation: WCCC Santiago 🇨🇱
+
+![WCCC / ECAI Validation Poster](https://github.com/amchess/ShashChess/blob/master/doc/41/EcaiPoster.jpg?raw=true)
 
 ShashChess achieved a significant milestone by being accepted into the **World Computer Chess Championship (WCCC) in Santiago**.
 
@@ -67,7 +69,21 @@ The `eval` command output has been completely overhauled to provide **"Actionabl
 
 This project and its professional validation would not have been possible without the support of:
 
-* **Prof. Paolo Ciancarini** (University of Bologna) for his academic guidance and contribution to the theoretical framework.
-* **Intel Italia** for the critical hardware support; validating a chess engine with this level of statistical confidence requires enterprise-grade computing power.
+<img align="left" width="100" src="https://github.com/amchess/ShashChess/blob/master/doc/41/s200_paolo.ciancarini.jpg?raw=true" alt="Prof. Paolo Ciancarini" style="margin-right: 15px;">
+
+**Prof. Paolo Ciancarini** (University of Bologna) for his academic guidance and contribution to the theoretical framework.
+
+<br clear="all">
+<br>
+
+<img align="left" width="120" src="https://github.com/amchess/ShashChess/blob/master/doc/41/intelitalia.jpg?raw=true" alt="Intel Italia" style="margin-right: 15px;">
+
+**Intel Italia** for the critical hardware support; validating a chess engine with this level of statistical confidence requires enterprise-grade computing power.
+
+<br clear="all">
+<br>
+
 * **Ing. Massimo Venuto** for his technical engineering contributions.
 * The **"Giants"** met at the **Santiago 2024** competition, who proved that the chess programming world is not just composed of sects of hypertrophic egos, but of genuine innovators and collaborators.
+
+![ECAI giants](https://github.com/amchess/ShashChess/blob/master/doc/41/ecai.jpg?raw=true)
