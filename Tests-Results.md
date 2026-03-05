@@ -24,7 +24,7 @@ For a granular analysis of each engine's performance on this suite, view the int
 
 * [📈 **ShashChess 41 Analysis Dashboard**](https://amchess.github.io/ShashChess/webpages/dashboard_ShashChess41.html)
 * [⛏️ **GoldDigger Mode Analysis Dashboard**](https://amchess.github.io/ShashChess/webpages/dashboard_ShashChess41GoldDigger.html)
-* [🐟 **Stockfish 18 Baseline Dashboard**](https://amchess.github.io/ShashChess/webpages/dashboard_stockfish18.html)
+* [🐟 **Stockfish 18 Baseline Dashboard**](https://amchess.github.io/ShashChess/webpages/dashboard_Stockfish18.html)
 * [Text report](https://github.com/amchess/ShashChess/blob/master/tests/Tests2026/results41/text_report.txt)
 
 ---
