@@ -1,1 +1,0 @@
-* [Matchplay 2019A - Graham Banks](https://github.com/amchess/ShashChess/blob/master/tests/TestSuiteCenterType/matches/ShashChess8.0-Stockfish03302019.pgn)
