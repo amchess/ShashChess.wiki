@@ -7,6 +7,8 @@
 
 [Independent AI Audit](https://github.com/amchess/ShashChess/wiki/IndependentAIAudit)
 
+[Tests](https://github.com/amchess/ShashChess/wiki/Tests)
+
 [Overview](https://github.com/amchess/ShashChess/wiki/Overview)
 
 [Tests](https://github.com/amchess/ShashChess/wiki/Tests)
