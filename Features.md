@@ -12,7 +12,7 @@ ShashChess extends the Stockfish architecture with a suite of unique features de
 
 ## ⚙️ Analysis Tools
 
-* [**Full Depth Threads**](https://github.com/amchess/ShashChess/wiki/Full Depth Threads)
+* [**Full Depth Threads**](https://github.com/amchess/ShashChess/wiki/Full-Depth-Threads)
   * *The ultimate tool for correspondence players. This feature allows specific threads to bypass standard pruning heuristics (LMR, Null Move), forcing a "Brute Force" check to find hidden tactical truths.*
 
 * [**Verbose Trace (Human Analysis)**](https://github.com/amchess/ShashChess/wiki/VerboseTrace)
