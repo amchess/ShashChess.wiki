@@ -13,10 +13,7 @@
 
 [Tests](https://github.com/amchess/ShashChess/wiki/Tests)
 
+[Features](https://github.com/amchess/ShashChess/wiki/Features)
+
 [They say about it...](https://github.com/amchess/ShashChess/wiki/They-say-about-it)
 
-[Events...](https://github.com/amchess/ShashChess/wiki/Events)
-
-[Presentation](https://github.com/amchess/ShashChess/wiki/Presentation-(English-language))
-
-[Presentazione (Italiano)](https://github.com/amchess/ShashChess/wiki/Presentazione-(Italiano))
