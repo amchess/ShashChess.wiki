@@ -3,6 +3,8 @@
 
 [[https://github.com/amchess/ShashChess/blob/master/logo/ShashChess.bmp|alt=closed]]
 
+[What's new](https://github.com/amchess/ShashChess/wiki/whatsnew)
+
 [Overview](https://github.com/amchess/ShashChess/wiki/Overview)
 
 [Tests](https://github.com/amchess/ShashChess/wiki/Tests)
