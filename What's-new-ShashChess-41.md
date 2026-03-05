@@ -78,7 +78,7 @@ This project and its professional validation would not have been possible withou
 
 <img align="left" width="100" src="https://github.com/amchess/ShashChess/blob/master/doc/41/MassimoVenuto.jpg?raw=true" alt="Prof. Paolo Ciancarini" style="margin-right: 15px;">
 
-**Ing. Massimo Venuto** for his technical engineering contributions.
+**Eng. Massimo Venuto** for his technical engineering contributions.
 
 <br clear="all">
 <br>
