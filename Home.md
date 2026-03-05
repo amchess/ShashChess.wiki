@@ -5,7 +5,7 @@
 
 [What's new ShashChess 41](https://github.com/amchess/ShashChess/wiki/What's-new-ShashChess-41)
 
-[Independent AI Audit](https://github.com/amchess/ShashChess/wiki/IndependentAIAudit)
+[Independent AI Audit](https://github.com/amchess/ShashChess/wiki/Independent-AI-Audit)
 
 [Tests](https://github.com/amchess/ShashChess/wiki/Tests)
 
