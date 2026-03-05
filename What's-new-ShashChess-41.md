@@ -76,6 +76,13 @@ This project and its professional validation would not have been possible withou
 <br clear="all">
 <br>
 
+<img align="left" width="100" src="https://github.com/amchess/ShashChess/blob/master/doc/41/MassimoVenuto.jpg?raw=true" alt="Prof. Paolo Ciancarini" style="margin-right: 15px;">
+
+**Ing. Massimo Venuto** for his technical engineering contributions.
+
+<br clear="all">
+<br>
+
 <img align="left" width="120" src="https://github.com/amchess/ShashChess/blob/master/doc/41/intelitalia.jpg?raw=true" alt="Intel Italia" style="margin-right: 15px;">
 
 **Intel Italia** for the critical hardware support; validating a chess engine with this level of statistical confidence requires enterprise-grade computing power.
@@ -83,7 +90,6 @@ This project and its professional validation would not have been possible withou
 <br clear="all">
 <br>
 
-* **Ing. Massimo Venuto** for his technical engineering contributions.
 * The **"Giants"** met at the **Santiago 2024** competition, who proved that the chess programming world is not just composed of sects of hypertrophic egos, but of genuine innovators and collaborators.
 
 ![ECAI giants](https://github.com/amchess/ShashChess/blob/master/doc/41/ecai.jpg?raw=true)
