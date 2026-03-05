@@ -3,7 +3,7 @@
 
 [[https://github.com/amchess/ShashChess/blob/master/logo/ShashChess.bmp|alt=closed]]
 
-[What's new 41](https://github.com/amchess/ShashChess/wiki/whatsnew41)
+[What's new ShashChess 41](https://github.com/amchess/ShashChess/wiki/whatsnewShashChess41)
 
 [Overview](https://github.com/amchess/ShashChess/wiki/Overview)
 
