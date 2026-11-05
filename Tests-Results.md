@@ -1,10 +1,4 @@
-# Tests Results: ShashChess 41 vs Stockfish 18
-
-Below is the comprehensive summary of the performance benchmarks comparing ShashChess 41 (Standard & GoldDigger) against Stockfish 18.
-
-![RecapFromBenchmark](https://github.com/amchess/ShashChess/blob/master/tests/Tests2026/RecapFromBenchmark.png?raw=true)
-
----
+# Tests Results: ShashChess 42 vs Stockfish 19
 
 ## 1. Hard Positions Aptitude Test (Complexity Benchmark)
 * **Test Suite:** [325 Hard Positions](tests/Tests2026/325.epd) (courtesy of Peter Martan)
