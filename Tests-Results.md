@@ -13,19 +13,20 @@ Below is the comprehensive summary of the performance benchmarks comparing Shash
 
 | Engine | Solved Positions | Success Rate |
 | :--- | :---: | :---: |
-| **ShashChess 41 GoldDigger** | **206** | **63.4%** |
-| ShashChess 41 Standard | 200 | 61.5% |
-| Stockfish 18 | 183 | 56.3% |
+| **ShashChess 42** | **199** | **61.2%** |
+| Stockfish 19 | 179 | 55.1% |
 
-> **Result:** ShashChess 41 GoldDigger solves **+23** more positions than Stockfish 18 (+12.5% relative performance), proving superior depth in complex scenarios.
 
 ### 📊 Detailed Analytical Dashboards
 For a granular analysis of each engine's performance on this suite, view the interactive reports:
 
-* [📈 **ShashChess 41 Analysis Dashboard**](https://amchess.github.io/ShashChess/webpages/dashboard_ShashChess41.html)
-* [⛏️ **GoldDigger Mode Analysis Dashboard**](https://amchess.github.io/ShashChess/webpages/dashboard_ShashChess41GoldDigger.html)
-* [🐟 **Stockfish 18 Baseline Dashboard**](https://amchess.github.io/ShashChess/webpages/dashboard_Stockfish18.html)
-* [Text report](https://github.com/amchess/ShashChess/blob/master/tests/Tests2026/results41/text_report.txt)
+* [📈 **ShashChess 41 Analysis Dashboard**](https://amchess.github.io/ShashChess/webpages/dashboard_ShashChess42.html)
+
+* [🐟 **Stockfish 19 Baseline Dashboard**](https://amchess.github.io/ShashChess/webpages/dashboard_Stockfish19.html)
+
+* [🐟 **Overview**](https://amchess.github.io/ShashChess/webpages/overview_dashboard.html)
+
+* [Text report](https://github.com/amchess/ShashChess/blob/master/tests/TestsShashChess42/epd/text_report.txt)
 
 ---
 
@@ -34,12 +35,6 @@ For a granular analysis of each engine's performance on this suite, view the int
 * **Games Played:** 300
 * **Time Control:** 25 Minutes + 10 Seconds increment (Classical)
 
-| Engine | Wins | Draws | Losses | Total Score |
-| :--- | :---: | :---: | :---: | :---: |
-| **ShashChess 41** | **67** | **178** | **55** | **156.0** |
-| Stockfish 18 | 55 | 178 | 67 | 144.0 |
-
-### Elo Performance
-* **ShashChess 41:** **+14 Elo** vs Stockfish 18
+* [Match](https://github.com/amchess/ShashChess/blob/master/tests/TestsShashChess42/match/match.txt)
 
 > **Conclusion:** In a direct confrontation at human tournament time controls, ShashChess 41 defeated Stockfish 18, demonstrating that the "Nugget" optimization strategy yields stronger play in balanced and strategic positions.
