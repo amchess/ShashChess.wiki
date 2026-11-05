@@ -1,8 +1,8 @@
 # Welcome to the ShashChess wiki!
 
-[ShashChess 42 What's New](https://github.com/amchess/ShashChess(ShashChess42WhatsNew.pdf)
-
 [[https://github.com/amchess/ShashChess/blob/master/logo/ShashChess.bmp|alt=closed]]
+
+[ShashChess 42 What's New](https://github.com/amchess/ShashChess(ShashChess42WhatsNew.pdf)
 
 [What's new ShashChess 41](https://github.com/amchess/ShashChess/wiki/What's-new-ShashChess-41)
 
