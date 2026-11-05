@@ -14,7 +14,7 @@
 ### 📊 Detailed Analytical Dashboards
 For a granular analysis of each engine's performance on this suite, view the interactive reports:
 
-* [📈 **ShashChess 41 Analysis Dashboard**](https://amchess.github.io/ShashChess/webpages/dashboard_ShashChess42.html)
+* [📈 **ShashChess 42 Analysis Dashboard**](https://amchess.github.io/ShashChess/webpages/dashboard_ShashChess42.html)
 
 * [🐟 **Stockfish 19 Baseline Dashboard**](https://amchess.github.io/ShashChess/webpages/dashboard_Stockfish19.html)
 
