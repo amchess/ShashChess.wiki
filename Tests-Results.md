@@ -14,13 +14,13 @@
 ### 📊 Detailed Analytical Dashboards
 For a granular analysis of each engine's performance on this suite, view the interactive reports:
 
-* [📈 **ShashChess 42 Analysis Dashboard**](https://amchess.github.io/ShashChess/webpages/dashboard_ShashChess42.html)
+* [📈 **ShashChess 43 Analysis Dashboard**](https://amchess.github.io/ShashChess/webpages/43/dashboard_ShashChess43.html)
 
-* [🐟 **Stockfish 19 Baseline Dashboard**](https://amchess.github.io/ShashChess/webpages/dashboard_Stockfish19.html)
+* [🐟 **Stockfish 19 Baseline Dashboard**](https://amchess.github.io/ShashChess/webpages/43/dashboard_Stockfish19.html)
 
-* [🐟 **Overview**](https://amchess.github.io/ShashChess/webpages/overview_dashboard.html)
+* [🐟 **Overview**](https://amchess.github.io/ShashChess/webpages/43/overview_dashboard.html)
 
-* [Text report](https://github.com/amchess/ShashChess/blob/master/tests/TestsShashChess42/epd/text_report.txt)
+* [Text report](https://github.com/amchess/ShashChess/blob/master/tests/TestsShashChess43/epd/325_1thread_60s/text_report.txt)
 
 ---
 
